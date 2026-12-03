@@ -13,7 +13,7 @@
 ---
 
 ## 🌐 Live Production Application
-- **Live URL**: [https://quantview-ai-5bbk.onrender.com/](https://quantview-ai-5bbk.onrender.com/)
+- **Live URL**: https://quantview-ai-zg81.onrender.com
 - **Local Host**: `http://127.0.0.1:8000`
 - **Interactive API Documentation**: `http://127.0.0.1:8000/docs`
 
